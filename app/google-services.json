@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145055136476",
+    "project_id": "licio-949ac",
+    "storage_bucket": "licio-949ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145055136476:android:c4079a7f1905e239039219",
+        "android_client_info": {
+          "package_name": "com.licio.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoStGYzw8uqnkUcZYSjHH9q2l2id-QwZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
